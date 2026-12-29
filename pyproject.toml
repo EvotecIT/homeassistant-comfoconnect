@@ -12,6 +12,8 @@ aiocomfoconnect = "0.3.1"
 
 [tool.poetry.group.dev.dependencies]
 homeassistant = "2026.10.2"
+# Keep the test fixture compatible with the HA Bluetooth manifest.
+habluetooth = "7.1.2"
 pytest = "^9.0"
 pytest-homeassistant-custom-component = "0.13.373"
 ruff = "^0.17.1"
