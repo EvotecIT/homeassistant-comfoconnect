@@ -71,3 +71,9 @@ If you have the existing `comfoconnect` integration installed, the configuration
 You should also remove the old configuration from the `configuration.yaml` file.
 
 If not, you can add the integration through the UI by going to the integrations page and adding the `Zehnder ComfoAirQ` integration.
+
+### Support diagnostics
+
+Download diagnostics from the integration entry to check bridge availability, sessions
+started and active alarm counts. The report uses cached state and omits alarm text,
+names, serial numbers and connection settings. An unloaded entry has no live health data.
